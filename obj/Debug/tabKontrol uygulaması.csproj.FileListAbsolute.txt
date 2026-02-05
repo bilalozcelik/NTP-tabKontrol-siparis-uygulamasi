@@ -1,0 +1,11 @@
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\bin\Debug\tabKontrol uygulaması.exe.config
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\bin\Debug\tabKontrol uygulaması.exe
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\bin\Debug\tabKontrol uygulaması.pdb
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\obj\Debug\tabKontrol uygulaması.csproj.AssemblyReference.cache
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\obj\Debug\tabKontrol_uygulaması.Form1.resources
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\obj\Debug\tabKontrol_uygulaması.Properties.Resources.resources
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\obj\Debug\tabKontrol uygulaması.csproj.GenerateResource.cache
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\obj\Debug\tabKontrol uygulaması.csproj.CoreCompileInputs.cache
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\obj\Debug\tabKontrol uygulaması.exe
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\obj\Debug\tabKontrol uygulaması.pdb
+C:\Users\Bilal\source\repos\tabKontrol uygulaması\tabKontrol uygulaması\obj\Debug\tabKontrol uygulaması.exe.config
